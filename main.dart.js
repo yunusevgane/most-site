@@ -33036,7 +33036,7 @@ q={}
 q.method="POST"
 q.body=a
 p=t.OS.a(r)
-if(p!=null)p.call(s,q)}catch(o){}},
+if(p!=null)p.call(s,"api/diary",q)}catch(o){}},
 hu(a,b,c,d){return A.b6f(a,b,c,d)},
 b6f(a,a0,a1,a2){var s=0,r=A.v(t.z),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d,c,b
 var $async$hu=A.w(function(a3,a4){if(a3===1){o.push(a4)
