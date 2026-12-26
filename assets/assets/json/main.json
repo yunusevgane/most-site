@@ -1,0 +1,15 @@
+{
+  "project": {
+    "id": "com.ajansmobil.mostrehber",
+    "name": "Most Rehber",
+    "baseUrl": "https://most.webyapar.com",
+    "privacyUrl": ""
+  },
+  "langs": ["tr", "en", "ar"],
+  "lang_names": {
+    "tr": "Türkçe",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "default": "tr"
+}
